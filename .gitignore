@@ -1,0 +1,31 @@
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Build and test output
+dist/
+coverage/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local environment files
+.env
+.env.*
+
+# Local generated artifacts
+getblock-910000-latest.dat
+getblock-910000-latest.json
+tmp/
+
+# Editor and cache files
+.idea/
+.vscode/
+.cache/
